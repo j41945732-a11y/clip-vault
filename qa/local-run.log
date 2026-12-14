@@ -1,0 +1,77 @@
+PASS 앱 로드 (title)  [CLIP VAULT — 나만의 클립·링크 저장함]
+PASS 빈 상태 표시
+PASS 빠른 추가: 링크 자동 판별  [[{"id": "mxni4mweba1i1", "type": "link", "title": "clip vault", "content": "https://github.com/j41945732-a11y/clip-vault", "tags": [], "pinned": false, "copies": 0, "secret": false}]]
+PASS 빠른 추가 토스트  [링크로 저장했어요!]
+PASS 링크 카드 도메인 표시  [github.com]
+PASS 링크 카드 열기 버튼
+PASS 링크 카드 제목 자동 생성  [clip vault]
+PASS 여러 줄 붙여넣기 → 편집 시트 열림
+PASS 줄바꿈 보존  ['npm install\nnpm run build && git push origin main\ndocker compose up -d']
+PASS 코드 자동 판별  [자동 판별: 코드]
+PASS 코드 저장(여러 줄 유지)  ["npm install\nnpm run build && git push origin main\ndocker compose up -d"]
+PASS 자동 판별 뱃지(메모)  [자동 판별: 메모]
+PASS 유형 수동 선택 표시  [직접 선택: 메모]
+PASS 시트 추가: 메모 저장  [[{"id": "mxni4o7imysx3", "type": "memo", "title": "무신사 반품 주소", "content": "무신사 반품 주소: 서울특별시 강남구 테헤란로 123 4층\n방문 수거 신청 후 3일 내 발송", "tags": ["쇼핑", "임시", "자주복사"], "pinned": true, "copies": 0, "secret": true}, {"id": "mxni4nfuhnnkd", "type": "code", "title": "배포 명령어", "content": "npm install\nnpm run build && git push origin main\ndocker compose up -d", "tags": [], "pinned": false, "copies": 0, "secret": false}, {"id": "mxni4mweba1i1", "type": "link", "title": "clip vault", "content": "https://github.com/j41945732-a11y/clip-vault", "tags": [], "pinned": false, "copies": 0, "secret": false}]]
+PASS 태그 3개 저장  [['쇼핑', '임시', '자주복사']]
+PASS 핀 고정 저장
+PASS 민감(블러) 저장
+PASS 고정 카드 최상단
+PASS 총 3개
+PASS 태그 필터(쇼핑) 1개
+PASS 유형 필터(링크) 1개
+PASS 유형 필터(고정) 1개
+PASS 유형 필터(코드) 1개
+PASS 검색 '반품' → 1개
+PASS 태그로도 검색됨
+PASS 본문(코드) 검색됨 · docker
+PASS 결과 없음 상태
+PASS 검색 지우면 전체 복귀
+PASS 가나다순(고정 우선 유지)  [['무신사 반품 주소', '배포 명령어', 'clip vault']]
+PASS 카드 탭 → 클립보드 복사(줄바꿈 포함)  ['npm install\nnpm run build && git push origin main\ndocker compose up -d']
+PASS 복사 토스트  [복사했어요!]
+PASS 복사 카운트 1 증가
+PASS 카드에 복사 횟수 표시  [1회]
+PASS 복사 버튼 → 카운트 2
+PASS 복사한 클립보드 유지
+PASS 열기 버튼 href  [https://github.com/j41945732-a11y/clip-vault]
+PASS 열기 버튼 새 탭·보안 속성
+PASS 열기 버튼 클릭 → 실제 새 탭 열림
+PASS 민감 메모 기본 블러
+PASS 눈 아이콘 → 블러 해제
+PASS 다시 블러 처리
+PASS 핀 토글 켜짐
+PASS 핀 토스트  [상단에 고정했어요]
+PASS 고정 카드 2개
+PASS 수정 시트에 기존 값
+PASS 수정 시트 유형 유지  [직접 선택: 링크]
+PASS 수정 반영  [클립볼트 저장소]
+PASS 수정 후 개수 유지(3)
+PASS localStorage 자동 저장
+PASS 새로고침 후 3개 유지  [3]
+PASS 새로고침 후 제목 유지
+PASS 새로고침 후 복사 카운트 유지
+PASS 새로고침 후 태그 유지
+PASS 테마 전환  [light -> dark]
+PASS 테마 새로고침 유지
+PASS 백업 메뉴 열림
+PASS JSON 내보내기 파일  [clip-vault-20261215.json]
+PASS 내보내기 파일명 규칙  [clip-vault-20261215.json]
+PASS 내보내기 후 메뉴 닫힘
+PASS 초기화 후 0개
+PASS JSON 가져오기 3개  [3개를 가져왔어요]
+PASS 가져오기 토스트  [3개를 가져왔어요]
+PASS 가져온 링크 줄바꿈 유지
+PASS 중복 가져오기 방지
+PASS 삭제 → 2개
+PASS 되돌리기 토스트
+PASS 되돌리기 → 3개 복구
+PASS 복구 토스트
+PASS 가로 스크롤 없음  [{'scrollW': 390, 'innerW': 390, 'fab': True, 'cardW': 362, 'tapMin': 28}]
+PASS 카드 폭 390에 맞음  [362]
+PASS FAB 표시
+PASS 콘솔 에러 0건  [[]]
+PASS 데스크톱: 3개 로드
+PASS 데스크톱 다열 그리드  [328px 328px 328px]
+PASS 데스크톱 콘솔 에러 0건  [[]]
+
+==== 75/75 passed ====

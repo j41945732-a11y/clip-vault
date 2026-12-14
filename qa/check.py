@@ -30,7 +30,7 @@ def paste_multiline(page, text):
         page.wait_for_timeout(200)
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(args=["--no-sandbox"])
+    browser = p.chromium.launch(args=["--no-sandbox","--disable-dev-shm-usage","--disable-gpu","--single-process","--no-zygote"])
     ctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
                               is_mobile=True, has_touch=True, locale="ko-KR",
                               permissions=["clipboard-read", "clipboard-write"])
@@ -288,7 +288,10 @@ with sync_playwright() as p:
           json.dumps(console_errors + page_errors, ensure_ascii=False)[:400])
 
     # ---------- 17. desktop ----------
-    dctx = browser.new_context(viewport={"width": 1440, "height": 900}, locale="ko-KR",
+    ctx.close()
+    browser.close()
+    browser2 = p.chromium.launch(args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu"])
+    dctx = browser2.new_context(viewport={"width": 1440, "height": 900}, locale="ko-KR",
                                permissions=["clipboard-read", "clipboard-write"])
     dp = dctx.new_page()
     derr = []
@@ -309,7 +312,7 @@ with sync_playwright() as p:
     dp.keyboard.press("Escape")
     check("데스크톱 콘솔 에러 0건", len(derr) == 0, str(derr)[:300])
     dctx.close()
-    browser.close()
+    browser2.close()
 
 passed = sum(1 for _, ok, _ in results if ok)
 print(f"\n==== {passed}/{len(results)} passed ====")
