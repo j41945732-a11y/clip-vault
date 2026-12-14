@@ -28,6 +28,17 @@
 - `localStorage` 자동 저장, JSON 내보내기/가져오기(중복 id는 건너뛰고 병합)
 - 라이트/다크 테마 전환(시스템 설정 자동, 선택은 저장)
 
+## 배포 (GitHub Pages)
+
+- 라이브: https://j41945732-a11y.github.io/clip-vault/ — Pages 소스는 **`gh-pages` 브랜치 / (root)**
+- `main`에 올린 내용을 사이트에 반영하려면:
+
+```bash
+git push origin main:gh-pages --force
+```
+
+- `index.html` 하나만 수정하면 되므로 의존성 설치·빌드 과정이 없습니다.
+
 ## 구조
 
 ```
